@@ -24,8 +24,12 @@
     small { display: block; margin-top: .65rem; color: #c4bddf }
     nav { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 1.65rem }
     figure { margin: 2.4rem auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2%; max-width: 39rem }
-    figure img { width: 100%; border-radius: 1rem; border: 1px solid #ffffff38 }
-    @media(max-width: 34rem) { figure { display: block } figure img { display: none } figure img:nth-child(2) { display: inline-block; width: min(88%,18rem) } }
+    figure a { min-width: 0; padding: 0; border-radius: 1rem; scroll-snap-align: start }
+    figure img { display: block; width: 100%; height: auto; border-radius: 1rem; border: 1px solid #ffffff38 }
+    @media(max-width: 34rem) {
+      main { min-width: 0; padding-top: 2rem }
+      figure { margin-top: 1.5rem; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(82%, 17rem); gap: .75rem; padding: .5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: .5rem; scrollbar-color: #a79ddd #242046 }
+    }
   </style>
 </head>
 <body>
@@ -35,8 +39,12 @@
     <h1>Gem Block <span>Pop</span></h1>
     <p>Fit pieces onto a 10 × 10 board. Clear full lines in Classic or chase gems through 50 Adventure Saga levels.</p>
     <a class="download" href="https://github.com/techdev-haris/gem-block-pop/releases/latest">Get the Android APK</a>
-    <small>On GitHub, choose the .apk file under Assets.</small>
-    <figure aria-label="Game preview"><img src="images/home.jpg" alt="Choose a game mode"/><img src="images/classic.jpg" alt="Classic game in progress"/><img src="images/adventure.jpg" alt="Adventure level map"/></figure>
+    <small>Choose the .apk file under Assets on GitHub. Contains ads.</small>
+    <figure aria-label="Game screenshots. Open any image for a larger view.">
+      <a href="images/classic.jpg"><img src="images/classic.jpg" width="824" height="1630" alt="Classic game in progress"></a>
+      <a href="images/adventure.jpg"><img src="images/adventure.jpg" width="824" height="1630" alt="Adventure Saga level map"></a>
+      <a href="images/home.jpg"><img src="images/home.jpg" width="824" height="1630" alt="Home screen and game modes"></a>
+    </figure>
     <nav aria-label="Game resources">
       <a href="./privacy-policy.html">Privacy policy</a>
       <a href="./app-ads.txt">app-ads.txt</a>

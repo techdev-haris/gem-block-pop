@@ -14,7 +14,7 @@ Drag pieces onto a 10 × 10 board. Fill a row or column to clear it, then decide
 | :---: | :---: | :---: |
 | ![Home screen with game modes](docs/images/home.jpg) | ![A Classic game in progress](docs/images/classic.jpg) | ![Level map with gem and ice goals](docs/images/adventure.jpg) |
 
-*Screenshots from the web build at a phone viewport. Android handles ads and device features separately.*
+*These screenshots show the web build at phone size, cropped to the game area. The Android game contains ads.*
 
 **Classic** saves the board on your device. Choose Continue to pick up where you left off. Clearing site or app storage removes local progress.
 
